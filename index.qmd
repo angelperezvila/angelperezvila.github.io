@@ -10,11 +10,11 @@ title: ""
 ::: {style="flex: 1;"}
 <h1 style="margin-top: 0;">
 
-Angel Perez Vila
+Angel Perez-Vila
 
 </h1>
 
-<p><strong>PhD Candidate in Operations Management</strong><br> University of Cincinnati</p>
+<p><strong>PhD Candidate in Operations Management</strong><br> Carl H. Lindner College of Business<br> University of Cincinnati</p>
 
 <p>Hi! I’m Angel. I study how emerging technologies can be integrated into logistics systems to improve efficiency, sustainability, and operational performance, with a particular focus on autonomous trucking and transportation optimization.</p>
 
@@ -26,18 +26,20 @@ Angel Perez Vila
 
 ### Research Areas
 
----
+------------------------------------------------------------------------
 
 **Deployment of Autonomous Trucks**\
 My work includes designing optimization models to determine how autonomous trucks can be integrated into existing freight networks, as well as quantifying their economic and broader societal impact. More specifically, some of my work studies how the deployment of autonomous trucking may impact small trucking companies and owner operators.
 
 -   **Perez-Vila A,** Lozano L, Fry M. "Autonomous Trucking Under Disruptions: A Robust Optimization Approach" *(Working Paper)*
+-   **Perez-Vila A,** Lozano L, Fry M. "Optimization of Autonomous Trucking for Long-Haul Freight: Operational and Labor Implications" (Submitted to *Manufacturing & Service Operations Management*)
+-   **Perez-Vila A,** Kunz N, Kotzab H. "The Invisible Majority: Small Trucking Companies in the Autonomous Trucking Revolution" (Submitted to *Journal of Business Logistics*)
 
 **Optimization of Logistics Networks**\
 This line of work centers on routing, network structure, and resource allocation in freight transportation systems. Ongoing projects include hub-based network design of relay systems for trucking operations.
 
 ### Contact
 
----
+------------------------------------------------------------------------
 
 Email: [perezval\@mail.uc.edu](mailto:perezval@mail.uc.edu)
