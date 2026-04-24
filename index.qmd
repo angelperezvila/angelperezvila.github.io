@@ -1,0 +1,26 @@
+---
+title: "Angel Perez Vila"
+---
+
+## About Me
+
+PhD Candidate in Operations Management at the University of Cincinnati.
+
+My research focuses on how emerging technologies can improve the efficiency and sustainability of logistics systems, with a current emphasis on autonomous trucking and transportation optimization.
+
+## Research Interests
+
+- Logistics and transportation systems  
+- Autonomous trucking  
+- Optimization under uncertainty  
+- Emerging technologies in supply chains  
+
+## Current Work
+
+- Optimization of autonomous trucking operations  
+- Integration of small trucking companies into emerging systems  
+- Robust modeling under disruption  
+
+## Contact
+
+Email: perezval@mail.uc.edu  

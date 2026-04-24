@@ -1,0 +1,19 @@
+project:
+  type: website
+
+website:
+  title: "Angel Perez Vila"
+  navbar:
+    left:
+      - text: Home
+        file: index.qmd
+      - text: Research
+        file: research.qmd
+      - text: Teaching
+        file: teaching.qmd
+      - text: CV
+        file: cv.qmd
+
+format:
+  html:
+    theme: cosmo
