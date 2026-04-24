@@ -1,26 +1,43 @@
 ---
-title: "Angel Perez Vila"
+title: ""
 ---
 
-## About Me
+::::: {style="display: flex; align-items: flex-start; gap: 35px; margin-top: 20px;"}
+::: {style="flex: 0 0 260px;"}
+<img src="images/profile.jpg" style="width: 100%; max-width: 260px;"/>
+:::
 
-PhD Candidate in Operations Management at the University of Cincinnati.
+::: {style="flex: 1;"}
+<h1 style="margin-top: 0;">
 
-My research focuses on how emerging technologies can improve the efficiency and sustainability of logistics systems, with a current emphasis on autonomous trucking and transportation optimization.
+Angel Perez Vila
 
-## Research Interests
+</h1>
 
-- Logistics and transportation systems  
-- Autonomous trucking  
-- Optimization under uncertainty  
-- Emerging technologies in supply chains  
+<p><strong>PhD Candidate in Operations Management</strong><br> University of Cincinnati</p>
 
-## Current Work
+<p>Hi! I’m Angel. I study how emerging technologies can be integrated into logistics systems to improve efficiency, sustainability, and operational performance, with a particular focus on autonomous trucking and transportation optimization.</p>
 
-- Optimization of autonomous trucking operations  
-- Integration of small trucking companies into emerging systems  
-- Robust modeling under disruption  
+<p>My work combines optimization modeling with industry collaborations to study real-world transportation systems.</p>
 
-## Contact
+<p><a href="research.html">Research</a> \| <a href="teaching.html">Teaching</a> \| <a href="cv.html">CV</a></p>
+:::
+:::::
 
-Email: perezval@mail.uc.edu  
+### Research Areas
+
+---
+
+**Deployment of Autonomous Trucks**\
+My work includes designing optimization models to determine how autonomous trucks can be integrated into existing freight networks, as well as quantifying their economic and broader societal impact. More specifically, some of my work studies how the deployment of autonomous trucking may impact small trucking companies and owner operators.
+
+-   **Perez-Vila A,** Lozano L, Fry M. "Autonomous Trucking Under Disruptions: A Robust Optimization Approach" *(Working Paper)*
+
+**Optimization of Logistics Networks**\
+This line of work centers on routing, network structure, and resource allocation in freight transportation systems. Ongoing projects include hub-based network design of relay systems for trucking operations.
+
+### Contact
+
+---
+
+Email: [perezval\@mail.uc.edu](mailto:perezval@mail.uc.edu)

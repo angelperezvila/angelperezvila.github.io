@@ -4,7 +4,7 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Autonomous Trucking Optimization\nShort description (2–3 lines max)\n\n\n\n\nIndustry Collaboration (3PL)\nBrief description of work and why it matters"
+    "text": "(To be added)"
   },
   {
     "objectID": "research.html#working-papers",
@@ -23,36 +23,78 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Angel Perez Vila",
+    "title": "\nAngel Perez Vila\n",
     "section": "",
-    "text": "PhD Candidate in Operations Management at the University of Cincinnati.\nMy research focuses on how emerging technologies can improve the efficiency and sustainability of logistics systems, with a current emphasis on autonomous trucking and transportation optimization."
+    "text": "PhD Candidate in Operations Management University of Cincinnati\n\n\nHi! I’m Angel. I study how emerging technologies can be integrated into logistics systems to improve efficiency, sustainability, and operational performance, with a particular focus on autonomous trucking and transportation optimization.\n\n\nMy work combines optimization modeling with industry collaborations to study real-world transportation systems.\n\n\nResearch | Teaching | CV\n\n\n\n\nResearch Areas\n\nDeployment of Autonomous Trucks\nMy work includes designing optimization models to determine how autonomous trucks can be integrated into existing freight networks, as well as quantifying their economic and broader societal impact. More specifically, some of my work studies how the deployment of autonomous trucking may impact small trucking companies and owner operators.\n\nPerez-Vila A, Lozano L, Fry M. “Autonomous Trucking Under Disruptions: A Robust Optimization Approach” (Working Paper)\n\nOptimization of Logistics Networks\nThis line of work centers on routing, network structure, and resource allocation in freight transportation systems. Ongoing projects include hub-based network design of relay systems for trucking operations.\n\n\nContact\n\nEmail: perezval@mail.uc.edu"
   },
   {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
     "title": "Angel Perez Vila",
     "section": "",
-    "text": "PhD Candidate in Operations Management at the University of Cincinnati.\nMy research focuses on how emerging technologies can improve the efficiency and sustainability of logistics systems, with a current emphasis on autonomous trucking and transportation optimization."
+    "text": "PhD Candidate in Operations Management at the University of Cincinnati.\nI study how emerging technologies can be integrated into logistics systems to improve efficiency, sustainability, and operational performance, with a particular focus on autonomous trucking."
   },
   {
     "objectID": "index.html#research-interests",
     "href": "index.html#research-interests",
     "title": "Angel Perez Vila",
     "section": "Research Interests",
-    "text": "Research Interests\n\nLogistics and transportation systems\n\nAutonomous trucking\n\nOptimization under uncertainty\n\nEmerging technologies in supply chains"
+    "text": "Research Interests\n\nLogistics and transportation systems\n\nAutonomous trucking\n\nTransportation optimization\n\nEmerging technologies in supply chains"
   },
   {
     "objectID": "index.html#current-work",
     "href": "index.html#current-work",
     "title": "Angel Perez Vila",
     "section": "Current Work",
-    "text": "Current Work\n\nOptimization of autonomous trucking operations\n\nIntegration of small trucking companies into emerging systems\n\nRobust modeling under disruption"
+    "text": "Current Work\n\nDesigning optimization models for autonomous trucking deployment\n\nStudying how small trucking companies can participate in emerging autonomous trucking systems\n\nDeveloping robust models for transportation systems facing operational disruptions"
   },
   {
     "objectID": "index.html#contact",
     "href": "index.html#contact",
-    "title": "Angel Perez Vila",
+    "title": "\nAngel Perez Vila\n",
     "section": "Contact",
     "text": "Contact\nEmail: perezval@mail.uc.edu"
+  },
+  {
+    "objectID": "index.html#angel-perez-vila",
+    "href": "index.html#angel-perez-vila",
+    "title": "Angel Perez Vila",
+    "section": "",
+    "text": "PhD Candidate in Operations Management at the University of Cincinnati.\nI study how emerging technologies can be integrated into logistics systems to improve efficiency, sustainability, and operational performance, with a particular focus on autonomous trucking."
+  },
+  {
+    "objectID": "index.html#phd-candidate-in-operations-management-university-of-cincinnati",
+    "href": "index.html#phd-candidate-in-operations-management-university-of-cincinnati",
+    "title": "Angel Perez Vila",
+    "section": "",
+    "text": "I study how emerging technologies can be integrated into logistics systems to improve efficiency, sustainability, and operational performance, with a particular focus on autonomous trucking and transportation optimization."
+  },
+  {
+    "objectID": "index.html#research-areas",
+    "href": "index.html#research-areas",
+    "title": "\nAngel Perez Vila\n",
+    "section": "Research Areas",
+    "text": "Research Areas\nAutonomous Trucking & Logistics Systems\nDesigning optimization models to evaluate how autonomous trucks can be integrated into existing freight networks.\nTransportation Optimization\nStudying routing, hub networks, resource allocation, and operational trade-offs in logistics systems.\nTechnology, Sustainability, and Operations\nExamining how emerging technologies can improve operational performance while supporting broader efficiency and sustainability goals."
+  },
+  {
+    "objectID": "index.html#current-projects",
+    "href": "index.html#current-projects",
+    "title": "Angel Perez Vila",
+    "section": "Current Projects",
+    "text": "Current Projects\nAutonomous Trucking Operations\nOptimization models for deploying autonomous trucks within hub-based transportation networks.\nSmall Trucking Companies in the Autonomous Trucking Revolution\nResearch on how smaller carriers can participate in emerging autonomous trucking ecosystems.\nRobust Transportation Systems\nModeling transportation decisions under disruption, uncertainty, and operational delays."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "(To be added)"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "(To be added)"
   }
 ]
