@@ -1,1 +1,13 @@
-/.quarto/
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Quarto (temporary files)
+.quarto/
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log

@@ -2,16 +2,16 @@
   {
     "objectID": "research.html",
     "href": "research.html",
-    "title": "Research",
+    "title": "Angel Perez Vila",
     "section": "",
-    "text": "(To be added)"
+    "text": "Optimization of logistics networks\nAutonomous trucking deployment\nEmerging technologies in supply chains\nSustainable operations"
   },
   {
     "objectID": "research.html#working-papers",
     "href": "research.html#working-papers",
-    "title": "Research",
-    "section": "",
-    "text": "Autonomous Trucking Optimization\nShort description (2–3 lines max)"
+    "title": "Angel Perez Vila",
+    "section": "Working Papers",
+    "text": "Working Papers\n\nPerez-Vila A, Lozano L, Fry M. “Autonomous Trucking Under Disruptions: A Robust Optimization Approach” (Working Paper)"
   },
   {
     "objectID": "research.html#projects",
@@ -96,5 +96,19 @@
     "title": "Teaching",
     "section": "",
     "text": "(To be added)"
+  },
+  {
+    "objectID": "research.html#research-interests",
+    "href": "research.html#research-interests",
+    "title": "Angel Perez Vila",
+    "section": "",
+    "text": "Optimization of logistics networks\nAutonomous trucking deployment\nEmerging technologies in supply chains\nSustainable operations"
+  },
+  {
+    "objectID": "research.html#manuscripts-under-review",
+    "href": "research.html#manuscripts-under-review",
+    "title": "Angel Perez Vila",
+    "section": "Manuscripts Under Review",
+    "text": "Manuscripts Under Review\n\nPerez-Vila A, Lozano L, Fry M. “Optimization of Autonomous Trucking for Long-Haul Freight: Operational and Labor Implications” (Submitted to Manufacturing & Service Operations Management)\nPerez-Vila A, Kunz N, Kotzab H. “The Invisible Majority: Small Trucking Companies in the Autonomous Trucking Revolution” (Submitted to Journal of Business Logistics)\nPerez-Vila A, Froehle C. “(Not) Walking the Talk: When Operational Actions (Don’t) Match Espoused Values (Submitted to Journal of Business Ethics)"
   }
 ]

@@ -1,6 +1,20 @@
 ---
-title: "Research"
-format: html
+title: ""
 ---
 
-*(To be added)*
+## Research Interests
+
+-   Optimization of logistics networks
+-   Autonomous trucking deployment
+-   Emerging technologies in supply chains
+-   Sustainable operations
+
+## Working Papers
+
+-   **Perez-Vila A,** Lozano L, Fry M. "Autonomous Trucking Under Disruptions: A Robust Optimization Approach" *(Working Paper)*
+
+## Manuscripts Under Review
+
+-   **Perez-Vila A,** Lozano L, Fry M. "Optimization of Autonomous Trucking for Long-Haul Freight: Operational and Labor Implications" (Submitted to *Manufacturing & Service Operations Management*)
+-   **Perez-Vila A,** Kunz N, Kotzab H. "The Invisible Majority: Small Trucking Companies in the Autonomous Trucking Revolution" (Submitted to *Journal of Business Logistics*)
+-   **Perez-Vila A,** Froehle C. "(Not) Walking the Talk: When Operational Actions (Don't) Match Espoused Values (Submitted to *Journal of Business Ethics*)
